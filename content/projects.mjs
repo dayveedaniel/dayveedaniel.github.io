@@ -3,10 +3,11 @@
 export const projects = [
   {
     slug: "enterprise-agent-evaluation", title: "Evaluating AI agents in enterprise workflows", category: "Synthetic data · Multilingual tool use", badge: "Ongoing", section: "projects",
-    summary: "Our AI lab simulates enterprise workflows to test how reliably agents use tools across languages. We verify the results by checking the changes agents make to synthetic company records.",
+    summary: "Our AI lab builds simulated environments to test how reliably agents complete enterprise workflows. We also study how well agents use tools across languages.",
     report: null,
     links: [
       { label: "Agent World Studio on GitHub", href: "https://github.com/eredoai/agent-world-studio" },
+      { label: "Agent World Environments on Hugging Face", href: "https://huggingface.co/datasets/Eredo/agent-world-environments" },
       { label: "Halo Train dataset on GitHub", href: "https://github.com/eredoai/halo_train" },
       { label: "Multilingual τ²-bench on Hugging Face", href: "https://huggingface.co/datasets/Eredo/tau-bench-multi" }
     ],
@@ -14,7 +15,8 @@ export const projects = [
       <p>Renewing a contract is one example of the enterprise workflows we study. We build simulated environments where agents can work across business applications, from HR systems to sales and customer support tools. We’re also exploring how to extend these evaluations to enterprise resource planning (ERP) systems.</p>
       <h2>Building tasks we can verify</h2>
       <p><strong>Agent World Studio</strong> is our public library for generating synthetic datasets and evaluation environments from a description of a business. It creates company records, simulated applications and tools an agent can call. Each task comes with a verifier that checks the agent’s work.</p>
-      <p>We’ve also released <strong>Halo Train</strong>, an open-source dataset of 100 tasks across eight simulated companies. Each task includes the starting records, a reference solution and an automated grader.</p>
+      <p>We published <strong>Agent World Environments</strong>, a collection of synthetic environments generated with Agent World Studio. It includes <strong>200 tasks across 10 simulated companies</strong>, from reconciling invoices to updating orders and sending messages.</p>
+      <p>The training set contains 100 tasks across eight companies, also available through <strong>Halo Train</strong>. We reserved another 100 tasks across two companies for validation. Each task includes starting records, a reference solution and an automated grader.</p>
       <h2>Can the agent do the same work in another language?</h2>
       <p>An agent might understand a customer’s request in another language and still struggle to use the tools in that language. For the renewal task, we want to know whether it can read the tool descriptions, interpret the search results and update the right quote.</p>
       <p>We’ve translated retail tasks from <strong>τ²-bench</strong> into <strong>Igbo, Yorùbá and Russian</strong>. Researchers can use the <a href="https://huggingface.co/datasets/Eredo/tau-bench-multi/tree/main/packs/retail">language packs</a> to compare how agents use customer service tools in each language and in English.</p>
