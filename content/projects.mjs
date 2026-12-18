@@ -7,7 +7,8 @@ export const projects = [
     report: null,
     links: [
       { label: "Agent World Studio on GitHub", href: "https://github.com/eredoai/agent-world-studio" },
-      { label: "Halo Train dataset on GitHub", href: "https://github.com/eredoai/halo_train" }
+      { label: "Halo Train dataset on GitHub", href: "https://github.com/eredoai/halo_train" },
+      { label: "Multilingual τ²-bench on Hugging Face", href: "https://huggingface.co/datasets/Eredo/tau-bench-multi" }
     ],
     body: `<p>Suppose a sales team asks an agent to apply a 10% discount to a customer’s renewal. How do we know the agent did it? We check that it updated the right quote, saved the correct price and left other quotes alone.</p>
       <p>In our AI lab, we simulate the tools and records that HR and sales teams use so we can check the results of each task. We’re also exploring how to extend these evaluations to enterprise resource planning (ERP) systems.</p>
@@ -16,7 +17,7 @@ export const projects = [
       <p>We’ve also released <strong>Halo Train</strong>, an open-source dataset of 100 tasks across eight simulated companies. Each task includes the starting records, a reference solution and an automated grader.</p>
       <h2>Can the agent do the same work in another language?</h2>
       <p>An agent might understand a customer’s request in another language and still struggle to use the tools in that language. For the renewal task, we want to know whether it can read the tool descriptions, interpret the search results and update the right quote.</p>
-      <p>We’ve released a multilingual version of <strong>τ-bench</strong> to help researchers test how well agents use tools during customer service conversations across languages.</p>
+      <p>We’ve translated retail tasks from <strong>τ²-bench</strong> into <strong>Igbo, Yorùbá and Russian</strong>. Researchers can use the <a href="https://huggingface.co/datasets/Eredo/tau-bench-multi/tree/main/packs/retail">language packs</a> to compare how agents use customer service tools in each language and in English.</p>
       <p>We’re building a library based on BabelFlow, the translation workflow described in the <a href="https://arxiv.org/abs/2609.23490">BabelArena paper</a>. Our goal is to translate instructions, tool descriptions and company records together while keeping the task and grading criteria consistent across languages. We plan to release the library publicly.</p>`
   },
   {
