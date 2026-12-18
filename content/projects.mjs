@@ -3,7 +3,7 @@
 export const projects = [
   {
     slug: "enterprise-agent-evaluation", title: "Evaluating AI agents in enterprise workflows", category: "Synthetic data · Multilingual tool use", badge: "Ongoing", section: "projects",
-    summary: "Our AI lab uses synthetic company records to test whether agents can complete HR and sales tasks. We also study how well agents use tools across languages.",
+    summary: "Our AI lab simulates enterprise workflows to test how reliably agents use tools across languages. We verify the results by checking the changes agents make to synthetic company records.",
     report: null,
     links: [
       { label: "Agent World Studio on GitHub", href: "https://github.com/eredoai/agent-world-studio" },
@@ -11,7 +11,7 @@ export const projects = [
       { label: "Multilingual τ²-bench on Hugging Face", href: "https://huggingface.co/datasets/Eredo/tau-bench-multi" }
     ],
     body: `<p>Suppose a sales team asks an agent to apply a 10% discount to a customer’s renewal. How do we know the agent did it? We check that it updated the right quote, saved the correct price and left other quotes alone.</p>
-      <p>In our AI lab, we simulate the tools and records that HR and sales teams use so we can check the results of each task. We’re also exploring how to extend these evaluations to enterprise resource planning (ERP) systems.</p>
+      <p>Renewing a contract is one example of the enterprise workflows we study. We build simulated environments where agents can work across business applications, from HR systems to sales and customer support tools. We’re also exploring how to extend these evaluations to enterprise resource planning (ERP) systems.</p>
       <h2>Building tasks we can verify</h2>
       <p><strong>Agent World Studio</strong> is our public library for generating synthetic datasets and evaluation environments from a description of a business. It creates company records, simulated applications and tools an agent can call. Each task comes with a verifier that checks the agent’s work.</p>
       <p>We’ve also released <strong>Halo Train</strong>, an open-source dataset of 100 tasks across eight simulated companies. Each task includes the starting records, a reference solution and an automated grader.</p>
