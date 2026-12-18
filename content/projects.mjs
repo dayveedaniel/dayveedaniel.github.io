@@ -2,6 +2,22 @@
 // Keep unavailable reports null until a matching source is supplied.
 export const projects = [
   {
+    slug: "enterprise-agent-evaluation", title: "Evaluating AI agents in enterprise workflows", category: "Synthetic data · Multilingual tool use", badge: "Ongoing", section: "projects",
+    summary: "Our student lab builds simulated ERP environments with synthetic data and automated checks. We’re adapting these benchmarks to test tool use across languages.",
+    report: null,
+    links: [
+      { label: "Agent World Studio on GitHub", href: "https://github.com/eredoai/agent-world-studio" },
+      { label: "Halo Train dataset on GitHub", href: "https://github.com/eredoai/halo_train" }
+    ],
+    body: `<p>I’m part of a small student lab studying how AI agents work with enterprise resource planning (ERP) systems. Suppose a customer qualifies for a 10% discount on a renewal. Can the agent find the right quote, apply the discount and save the change? We check the updated record to see whether the agent succeeded.</p>
+      <h2>Building tasks we can verify</h2>
+      <p><strong>Agent World Studio</strong> is our public library for generating synthetic datasets and evaluation environments from a description of a business. It creates company records, simulated applications and tools an agent can call. Each task comes with a verifier that checks the agent’s work.</p>
+      <p>We’ve also released <strong>Halo Train</strong>, an open-source dataset of 100 tasks across eight simulated companies. Each task includes the starting records, a reference solution and an automated grader.</p>
+      <h2>Can the agent do the same work in another language?</h2>
+      <p>Many agent benchmarks focus on English. An agent might understand a customer’s request in another language and still struggle to use the tools in that language. For the renewal task, we want to know whether it can read the tool descriptions, interpret the search results and update the right quote.</p>
+      <p>We’re building a library based on BabelFlow, the translation workflow described in the <a href="https://arxiv.org/abs/2609.23490">BabelArena paper</a>. Our goal is to translate instructions, tool descriptions and company records together while keeping the task and grading criteria consistent across languages. We plan to release the library publicly.</p>`
+  },
+  {
     slug: "multilingual-math", title: "Multilingual math reasoning", category: "Synthetic data · SFT · Eval", section: "projects",
     date: "2026-07",
     summary: "Synthetic data generation for SFT in local African languages (Igbo, Hausa, and Yoruba), with evaluation to identify harder maths questions.",
@@ -105,19 +121,6 @@ export const projects = [
       <h2>Making predictions inspectable</h2><p>The interface accepts a photograph and an optional name, returns ranked families and possible relationships, and offers an explanation view. SHAP-based heatmaps highlight image regions associated with the model's decision, giving users something to inspect beyond a score.</p>
       <h2>Scope of the result</h2><p>The report presents the system design and example interface outputs rather than a comprehensive quantitative accuracy benchmark. These outputs are model-generated candidates within a research dataset; facial similarity does not verify a biological relationship.</p>
       <p class="article-note">Team project with Danil Afonchikov, Kelvin Asu Ekuri, and Ivan Kiselyov.</p>`
-  },
-  {
-    slug: "highway-reinforcement-learning", title: "Reinforcement learning for highway driving", category: "RL · Evaluation", section: "projects",
-    date: "2025-03",
-    summary: "Comparing four driving agents—and finding out why fewer collisions can hide the wrong behavior.",
-    report: { source: "rl_project.pdf", file: "highway-reinforcement-learning.pdf" },
-    body: `<p>A driving agent can improve its reward without learning the behavior we actually want. In this project, our team compared DQN, PPO, TD3, and SAC in the highway-env simulator and examined both their learning curves and their driving behavior.</p>
-      <h2>The experiment</h2><p>We used Stable Baselines3 implementations with structured vehicle observations. DQN and PPO operated with discrete actions, while TD3 and SAC used continuous control. The reward encouraged speed and lane preferences while penalizing collisions.</p>
-      <p>Average reward and collision rate offered two views of training. Watching the resulting policies provided a third—and proved essential for interpreting those metrics.</p>
-      <h2>The reward loophole</h2><p>TD3 appeared to avoid collisions successfully, but did so by drifting off the road. Its low collision rate therefore did not demonstrate safe highway driving. PPO showed the most stable and realistic lane-keeping behavior in the reported experiments; the other agents exhibited different patterns of instability or drift.</p>
-      <h2>What I took from it</h2><p>The useful lesson is about evaluation: a score only captures what the environment measures. A collision metric needs to be considered alongside road boundaries and valid driving behavior. The report proposes explicit off-road penalties and richer training setups as next steps.</p>
-      <p>These findings concern the particular simulated task and reward configuration, not real-world autonomous-driving performance.</p>
-      <p class="article-note">Team project with Kelvin Asu Ekuri, Danil Afonchikov, and Ivan Kiselyov.</p>`
   },
   {
     slug: "software-metrics", title: "Selecting software-engineering metrics", category: "Published · Springer", section: "research",
