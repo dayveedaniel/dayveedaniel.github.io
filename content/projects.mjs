@@ -3,18 +3,20 @@
 export const projects = [
   {
     slug: "enterprise-agent-evaluation", title: "Evaluating AI agents in enterprise workflows", category: "Synthetic data · Multilingual tool use", badge: "Ongoing", section: "projects",
-    summary: "Our student lab builds simulated ERP environments with synthetic data and automated checks. We’re adapting these benchmarks to test tool use across languages.",
+    summary: "Our AI lab uses synthetic company records to test whether agents can complete HR and sales tasks. We also study how well agents use tools across languages.",
     report: null,
     links: [
       { label: "Agent World Studio on GitHub", href: "https://github.com/eredoai/agent-world-studio" },
       { label: "Halo Train dataset on GitHub", href: "https://github.com/eredoai/halo_train" }
     ],
-    body: `<p>I’m part of a small student lab studying how AI agents work with enterprise resource planning (ERP) systems. Suppose a customer qualifies for a 10% discount on a renewal. Can the agent find the right quote, apply the discount and save the change? We check the updated record to see whether the agent succeeded.</p>
+    body: `<p>Suppose a sales team asks an agent to apply a 10% discount to a customer’s renewal. How do we know the agent did it? We check that it updated the right quote, saved the correct price and left other quotes alone.</p>
+      <p>In our AI lab, we simulate the tools and records that HR and sales teams use so we can check the results of each task. We’re also exploring how to extend these evaluations to enterprise resource planning (ERP) systems.</p>
       <h2>Building tasks we can verify</h2>
       <p><strong>Agent World Studio</strong> is our public library for generating synthetic datasets and evaluation environments from a description of a business. It creates company records, simulated applications and tools an agent can call. Each task comes with a verifier that checks the agent’s work.</p>
       <p>We’ve also released <strong>Halo Train</strong>, an open-source dataset of 100 tasks across eight simulated companies. Each task includes the starting records, a reference solution and an automated grader.</p>
       <h2>Can the agent do the same work in another language?</h2>
-      <p>Many agent benchmarks focus on English. An agent might understand a customer’s request in another language and still struggle to use the tools in that language. For the renewal task, we want to know whether it can read the tool descriptions, interpret the search results and update the right quote.</p>
+      <p>An agent might understand a customer’s request in another language and still struggle to use the tools in that language. For the renewal task, we want to know whether it can read the tool descriptions, interpret the search results and update the right quote.</p>
+      <p>We’ve released a multilingual version of <strong>τ-bench</strong> to help researchers test how well agents use tools during customer service conversations across languages.</p>
       <p>We’re building a library based on BabelFlow, the translation workflow described in the <a href="https://arxiv.org/abs/2609.23490">BabelArena paper</a>. Our goal is to translate instructions, tool descriptions and company records together while keeping the task and grading criteria consistent across languages. We plan to release the library publicly.</p>`
   },
   {
